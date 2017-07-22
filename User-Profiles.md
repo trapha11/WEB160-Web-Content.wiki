@@ -1,5 +1,6 @@
 ## User 1 
 
+![Jane Doe](https://github.com/trapha11/WEB160---Web-Content-/blob/master/images/janedoe.png)
 
 Name: Big corporate hunter Barbara
 
@@ -20,7 +21,7 @@ Needs: Information about me as a person, my goals and what do I bring to the tab
 
 ## User 2
 
-
+![John Doe](https://github.com/trapha11/WEB160---Web-Content-/blob/master/images/johndoe.png)
 
 Name: Local Business Landon
 
