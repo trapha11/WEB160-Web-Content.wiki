@@ -4,9 +4,9 @@
 	I am a great web designer. I am good at what I do, efficient and effective in communicating. 
 **3. What is the perception, attitude and tone that the user will feel most comfortable with and why?**
  	Friendly, informative and know what I am talking about but not too technical.
-4. What perception, attitude and tone does the client want to convey to the user and why?
+**4. What perception, attitude and tone does the client want to convey to the user and why?**
         Professional and well organized thought to show I am capable and trustable with their website. 
-5. What might be some typical questions the potential user might ask about your site’s business or organization? (Write at least 20 questions.)
+**5. What might be some typical questions the potential user might ask about your site’s business or organization? (Write at least 20 questions.)**
         1. What is my rate?
 		It is all depend on the scope of the project. More details will be display on my page. 
         2. What services am I offering?
