@@ -32,14 +32,17 @@ Description: Project list page with a list of thumbnail images of projects with 
 Page Name: Blog
 Title: Blog | TidbitWebDesign | Seattle, WA
 Description: Blog page with a list of thumbnail images that link to a posting.
+
 	3.1 – Blog Post 1(Destination Page)
 	Page Name: Blog post 1 (actual title of the posting)
 	Title: Blog post 1| Blog | TidbitWebDesign | Seattle, WA
 	Description: News posting page with images, sharing my of findings, discovery on different projects to the web developer community.
+
 	3.2 – Blog Post 2(Destination Page)
 	Page Name: Blog post 1 (actual title of the posting)
 	Title: Blog post 1| Blog | TidbitWebDesign | Seattle, WA
 	Description: News posting page with images, sharing my of findings, discovery on different projects to the web developer community.
+
 	3.3 – Blog Post 3(Destination Page)
         Page Name: Blog post 1 (actual title of the posting)
 	Title: Blog post 1| Blog | TidbitWebDesign | Seattle, WA
