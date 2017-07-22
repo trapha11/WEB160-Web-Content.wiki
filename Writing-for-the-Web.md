@@ -2,8 +2,8 @@ Week Two (07/03 – 07/07):
 [User Profiles](https://github.com/trapha11/WEB160---Web-Content-/wiki/User-Profiles)
 
 Week Three (07/10 – 07/14):
-[Project Scope](https://github.com/trapha11/WEB160---Web-Content-/wiki/Project-Scope)
-Content Outline
+[Project Scope](https://github.com/trapha11/WEB160---Web-Content-/wiki/Project-Scope) and
+[Content Outline](https://github.com/trapha11/WEB160---Web-Content-/wiki/Content-Outline)
 
 Week Four (07/17 – 07/21):
 Keywords, Page Titles & Meta Descriptions
