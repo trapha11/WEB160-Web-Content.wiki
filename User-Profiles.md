@@ -1,6 +1,8 @@
 ## User 1 
 
 ![Jane Doe](https://github.com/trapha11/WEB160---Web-Content-/blob/master/images/janedoe.png)
+***
+
 
 **Name:** Big corporate hunter Barbara
 
@@ -36,4 +38,5 @@
 
 **Usage:** About page, portfolios and blog to learn about the personality and if I communicate in the way that he could understand.
 
-**Needs:** Information that give him information about how I communicate regarding my web work. Preferably not a lot of technical words that he can’t understand. Also portfolio with impressive visual and current up todate style. 
+**Needs:** Information that give him information about how I communicate regarding my web work. Preferably not a lot of technical words that he can’t understand. Also portfolio with impressive visual and current up to date style. 
+
