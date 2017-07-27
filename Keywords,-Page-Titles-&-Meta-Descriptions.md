@@ -1,4 +1,4 @@
-**0.0 – Home (Home Page)**
+## **0.0 – Home (Home Page)**
 
 **Page Name:** Home
 
@@ -8,7 +8,7 @@
 
 **MetaDescription:**  Professional web designer who specializes in intuitive user friendly websites in the Greater Seattle area. Past Project include: wireframes design for non-profit City of Seattle, Wordpress sites for business owner. 
 
-**1.0 – About (Destination Page)**
+## **1.0 – About (Destination Page)**
 
 **Page Name:** About
 
@@ -18,7 +18,7 @@
 
 **MetaDescription:**  Trang Pham is a Front-end web developer, and founder of Tidbit Web Design in the Greater Seattle area of Washington. Tidbit Web Design provide variety of web development services.
 
-**2.0 – Projects (Gateway Page)**
+## **2.0 – Projects (Gateway Page)**
 **Page Name:** Projects
 
 **KeyWords:** tidbit web design’s projects, tidbit web design, web design, web development, ux design, web portfolio, web projects, previous web work, website designer, web server, web application, responsive, intuitive web design, wireframes, html, css, sass, scss, javascript, jquery, php, fonts, logo designing, brand specification, slack, sketch, github, adobe suite, microsoft suite, bracket, seattle, washington
@@ -27,7 +27,7 @@
 
 **MetaDescription:**  Projects showcase some of Tidbit Web Design’s previous work. Click to see details of what services was applied to each project.
 
-**2.1 – Project 1 (Destination Page)**
+### **2.1 – Project 1 (Destination Page)**
 
 **Page Name:** Project 1 (Actual Name of the project)
 
@@ -37,7 +37,7 @@
 
 **MetaDescription:**  Project detail page with a description of the project: screenshots, summary of what this project is about and why it is being show case(what skills, techniques or new practices being tested, etc.) and a link to the actual site.
 
-**2.2 – Project 2 (Destination Page)**
+### **2.2 – Project 2 (Destination Page)**
 
 **Page Name:** Project 2 (Actual Name of the project)
 
@@ -47,7 +47,7 @@
 
 **MetaDescription:**  Project detail page with a description of the project: screenshots, summary of what this project is about and why it is being show case(what skills, techniques or new practices being tested, etc.) and a link to the actual site.
 
-**2.3 – Project 3 (Destination Page)**
+### **2.3 – Project 3 (Destination Page)**
 
 **Page Name:** Project 3 (Actual Name of the project)
 
@@ -57,7 +57,7 @@
 
 **MetaDescription:**  Project detail page with a description of the project: screenshots, summary of what this project is about and why it is being show case(what skills, techniques or new practices being tested, etc.) and a link to the actual site.
 
-**3.0 – Blog (Gateway Page)**
+## **3.0 – Blog (Gateway Page)**
 
 **Page Name:** Blog
 
@@ -67,7 +67,7 @@
 
 **MetaDescription:**  Tidbit web design enjoy documenting interesting work in progress, new findings, or the before and after of redesign websites.
 
-**3.1 – Blog Post 1(Destination Page)**
+### **3.1 – Blog Post 1(Destination Page)**
 
 **Page Name:** Blog Post 1 (Actual Name of the posting)
 
@@ -77,7 +77,7 @@
 
 **MetaDescription:**  News posting page with images, sharing my of findings, discovery on different projects to the web developer community.
 
-****3.2 – Blog Post 2(Destination Page)****
+### ****3.2 – Blog Post 2(Destination Page)****
 
 ****Page Name:**** Blog Post 2 (Actual Name of the posting)
 
@@ -87,7 +87,7 @@
 
 ****MetaDescription:****  News posting page with images, sharing my of findings, discovery on different projects to the web developer community.
 
-****3.3 – Blog Post 3(Destination Page)****
+### ****3.3 – Blog Post 3(Destination Page)****
 
 ****Page Name:**** Blog Post 3 (Actual Name of the posting)
 
@@ -97,7 +97,7 @@
 
 ****MetaDescription:****  News posting page with images, sharing my of findings, discovery on different projects to the web developer community.
 
-****4.0 – Contact (Destination Page)****
+## ****4.0 – Contact (Destination Page)****
 
 ****Page Name:**** Contact
 
