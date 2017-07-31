@@ -9,7 +9,7 @@ Week Four (07/17 – 07/21):
 [Keywords, Page Titles & Meta Descriptions](https://github.com/trapha11/WEB160---Web-Content-/wiki/Keywords,-Page-Titles-&-Meta-Descriptions)
 
 Week Five (07/24 – 07/28):
-Headlines & Paragraph
+[Headline & Paragraphs](https://github.com/trapha11/WEB160-Web-Content/wiki/Headlines-and-Paragraphs)
 
 Week Six (07/31 – 08/04):
 Sentences & List Items
