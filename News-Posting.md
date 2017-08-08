@@ -35,7 +35,7 @@ First we updated the title using Switch Case $title:
 
        $title = THIS_PAGE;
 
-   }
+    }
 
 Once this is done it also updates the page Banner.
 
