@@ -16,7 +16,7 @@ Week Six (07/31 – 08/04):
 
 Week Seven (08/07 – 08/11):
 [News Posting](https://github.com/trapha11/WEB160-Web-Content/wiki/News-Posting)
-Content Critiques
+ and Content Critiques
 
 Finals Week (08/14 – 08/18):
 Final Project
