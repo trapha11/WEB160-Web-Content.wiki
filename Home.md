@@ -12,7 +12,7 @@ Week Five (07/24 – 07/28):
 [Headline & Paragraphs](https://github.com/trapha11/WEB160-Web-Content/wiki/Headlines-and-Paragraphs)
 
 Week Six (07/31 – 08/04):
-Sentences & List Items
+[Sentences & List Items](https://github.com/trapha11/WEB160-Web-Content/wiki/Sentences-&-List-Items)
 
 Week Seven (08/07 – 08/11):
 [News Posting](https://github.com/trapha11/WEB160-Web-Content/wiki/News-Posting)
