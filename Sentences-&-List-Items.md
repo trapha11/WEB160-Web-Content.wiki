@@ -58,6 +58,7 @@ Clients approach me when they are looking for services below:
 **KeyWords**: tidbit web design’s projects, web projects, previous web work, tidbit web design, web design, web development, ux design, web portfolio, website designer, web server, web application, responsive, intuitive web design, wireframes, html, css, sass, scss, javascript, jquery, php, fonts, logo designing, brand specification, slack, sketch, github, adobe suite, microsoft suite, bracket, seattle, washington
 
 **Title:**  Project 1 | Projects | TidbitWebDesign | Seattle, WA
+
 **MetaDescription:**  Project detail page with a description of the project: screenshots, summary of what this project is about and why it is being show case(what skills, techniques or new practices being tested, etc.) and a link to the actual site.
 
 **Project 1 (Destination Page):** 
@@ -83,7 +84,7 @@ Clients approach me when they are looking for services below:
 
 **MetaDescription:**  Project detail page with a description of the project: screenshots, summary of what this project is about and why it is being show case(what skills, techniques or new practices being tested, etc.) and a link to the actual site.
 
-**Project 2 (Destination Page): **
+**Project 2 (Destination Page):**
 
 **Background** - provides the general situation for the client
 
@@ -106,7 +107,7 @@ Clients approach me when they are looking for services below:
 
 **MetaDescription:**  Project detail page with a description of the project: screenshots, summary of what this project is about and why it is being show case(what skills, techniques or new practices being tested, etc.) and a link to the actual site.
 
-**Project 3 (Destination Page): **
+**Project 3 (Destination Page):**
 
 **Background** - provides the general situation for the client
 
