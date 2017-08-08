@@ -23,15 +23,15 @@ First we updated the title using Switch Case $title:
 
         $title=’Template Page’;
 
-   break;
+    break;
 
-   case ‘contact.php’:
+    case ‘contact.php’:
 
        $title=’Contact Page’;
 
-   break;    
+    break;    
 
-   default :    
+    default :    
 
        $title = THIS_PAGE;
 
